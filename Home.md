@@ -1,1 +1,1 @@
-Welcome to the betrayedpeople wiki!
+우리는 3팀이다
